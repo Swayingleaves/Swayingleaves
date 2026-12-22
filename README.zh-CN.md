@@ -44,7 +44,7 @@
 
 一个 AI 驱动的创作工作台，致力于将图片生成、视频生成与智能工作流整合到统一的创作体验中。
 
-🔗 **项目地址：** [GitHub 仓库](https://github.com/Swayingleaves/novanova-studio) · [在线体验](https://novanovastudio.cn/)
+🔗 **项目地址：** [GitHub 仓库](https://github.com/Swayingleaves/novanova-studio) · [在线体验](https://nanai.tv/)
 
 **核心探索方向**
 
