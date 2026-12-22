@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://novanovastudio.cn/">
+  <a href="https://nanai.tv/">
     <img src="https://img.shields.io/badge/NovaNova%20Studio-Explore-8B5CF6?style=for-the-badge" alt="NovaNova Studio" />
   </a>
   <a href="https://github.com/Swayingleaves">
