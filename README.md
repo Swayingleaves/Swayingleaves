@@ -44,7 +44,7 @@ I enjoy turning ideas into real products — from backend architecture and distr
 
 An AI-powered creative workspace designed to bring image generation, video generation, and intelligent workflows together in one place.
 
-🔗 **Explore:** [GitHub Repository](https://github.com/Swayingleaves/novanova-studio) · [Live Website](https://novanovastudio.cn/)
+🔗 **Explore:** [GitHub Repository](https://github.com/Swayingleaves/novanova-studio) · [Live Website](https://nanai.tv/)
 
 **Key areas of interest**
 
